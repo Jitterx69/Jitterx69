@@ -13,7 +13,7 @@ DevSecOps Engineer & Network Security Architect working on security-first, large
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Jitterx69&theme=react&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Jitterx69&theme=dark&no-frame=true&no-bg=true&margin-w=4)
+![](https://github-profile-trophy.vercel.app/?username=Jitterx69&theme=dark&no-frame=true&no-bg=true&margin-w=4&v=2)
 
 
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
